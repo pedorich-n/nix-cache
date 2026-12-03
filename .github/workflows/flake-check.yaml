@@ -1,6 +1,9 @@
 name: Nix Flake Check
 on: push
 
+permissions:
+  contents: read
+
 jobs:
   nix-flake-check:
     uses: pedorich-n/github-workflows/.github/workflows/flake-check.yaml@d7787b19c4f1eb677b83449261a1ee070953d095 # main
