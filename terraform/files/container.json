@@ -1,7 +1,7 @@
 {
   "image": "mic92/niks3",
   "registry": "ghcr.io",
-  "version": "v1.19.0",
-  "digest": "sha256:732f9006ee9fb9a68fbffc9570e0d4b9766e451ff25451d7ff7ce465b95ef320",
+  "version": "v1.20.0",
+  "digest": "sha256:10241355e87df937d0f8a568434b7b2c88a8bb5e23e811dfac624f150da5c14e",
   "versioning": "semver"
 }
